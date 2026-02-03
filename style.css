@@ -1,0 +1,164 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+.container {
+    background-color: #E5E5FD;
+    min-height: 100vh;
+    border: 10px solid #1D1E4C;
+}
+
+.content {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.top-section {
+    margin-top: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.top-section h1 {
+    font-size: 50px;
+    color: #000;
+    font-weight: 500;
+}
+
+.top-section h4 {
+    font-size: 25px;
+    text-align: end;
+    font-weight: 500;
+}
+
+.image-container,
+img {
+    width: 300px;
+    height: 320px;
+    border-radius: 45%;
+}
+
+.about-section {
+    margin-top: 55px;
+}
+
+.about-section h2 {
+    font-size: 72px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.about-section p {
+    font-size: 15px;
+    line-height: 22px;
+    letter-spacing: 8%;
+    text-align: justify;
+}
+
+.biography-section {
+    margin: 50px 0;
+}
+
+.biography-section h3 {
+    margin-bottom: 20px;
+}
+
+.biography-section ul {
+    margin-left: 30px;
+}
+
+.biography-section li {
+    margin-bottom: 8px;
+}
+
+footer {
+    margin: 40px 0;
+}
+
+footer p {
+    text-align: end;
+}
+
+footer p a {
+    text-decoration: none;
+}
+
+@media (max-width: 900px) {
+    .content {
+        max-width: 700px;
+    }
+
+    .image-container img {
+        width: 250px;
+        height: 280px;
+    }
+
+    .top-section h1 {
+        font-size: 38px;
+    }
+}
+
+@media (max-width: 768px) {
+    .content {
+        max-width: 600px;
+    }
+
+    .image-container img {
+        width: 200px;
+        height: 220px;
+    }
+
+    .top-section h1 {
+        font-size: 29px;
+    }
+
+    .about-section h2 {
+        font-size: 60px;
+    }
+}
+
+@media (max-width: 600px) {
+    .content {
+        max-width: 450px;
+    }
+
+    .image-container img {
+        margin-left: 50px;
+    }
+
+    .top-section {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .about-section h2 {
+        font-size: 50px;
+    }
+}
+
+@media (max-width: 480px) {
+    .content {
+        max-width: 300px;
+    }
+
+    .about-section h2 {
+        font-size: 40px;
+    }
+
+    .about-section p {
+        font-size: 12px;
+    }
+
+    .biography-section li {
+        font-size: 14px;
+    }
+
+    footer p {
+        font-size: 12px;
+    }
+}
